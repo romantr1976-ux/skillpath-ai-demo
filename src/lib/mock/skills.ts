@@ -1,0 +1,35 @@
+export const demoSkills = {
+  hard: [
+    "Excel",
+    "Documentation",
+    "Tool handling",
+    "Diagnostics",
+    "Customer support",
+    "Route planning",
+    "Quality control",
+    "Basic SQL",
+    "Jira basics",
+    "MS Office",
+  ],
+  soft: [
+    "Communication",
+    "Reliability",
+    "Problem solving",
+    "Patience",
+    "Teamwork",
+    "Attention to detail",
+    "Time management",
+    "Learning ability",
+  ],
+  transferable: [
+    "Technical thinking",
+    "Operational discipline",
+    "Customer orientation",
+    "Structured learning",
+    "Safety awareness",
+    "Process mapping",
+    "Needs analysis",
+    "Analytical thinking",
+  ],
+};
+

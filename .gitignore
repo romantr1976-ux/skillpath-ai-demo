@@ -1,0 +1,21 @@
+node_modules
+.next
+.env
+.env.local
+.env.production
+*.log
+*.tsbuildinfo
+.DS_Store
+coverage
+dist
+.prisma
+dev.db
+
+# Private product materials must stay outside this public demo repository.
+private/
+prompts/
+scoring/private/
+integrations/production/
+billing/
+customer-data/
+internal-roadmap/
